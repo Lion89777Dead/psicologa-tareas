@@ -1,1 +1,18 @@
-{\n  "name": "psicologa-tareas",\n  "version": "1.0.0",\n  "description": "A simple application for managing psychologist tasks",\n  "main": "index.js",\n  "scripts": {\n    "test": "echo 'Error: no test specified' && exit 1"\n  },\n  "author": "Lion89777Dead",\n  "license": "ISC",\n  "dependencies": {\n    "express": "latest",\n    "sqlite3": "latest",\n    "body-parser": "latest"\n  }\n}
+{
+  "name": "psicologa-tareas",
+  "version": "1.0.0",
+  "description": "Sistema de tareas para psicóloga",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["tasks", "psychologist"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "body-parser": "^1.20.2"
+  }
+}
